@@ -3,8 +3,12 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 export const metadata = {
-  title: "Hope Foundation",
-  description: "Serving communities through education, outreach, and compassion.",
+  title: {
+    default: "Ragwar Foundation",
+    template: "%s | Hope Foundation",
+  },
+  description:
+    "A nonprofit organization dedicated to education, outreach, and community development.",
 };
 
 export default function RootLayout({
